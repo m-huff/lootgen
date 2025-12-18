@@ -1,0 +1,5 @@
+{
+  "name": "LootGen",
+  "description": "A high-end loot and shop inventory generator for D&D and tabletop RPGs, powered by Gemini AI for creative and context-aware item generation.",
+  "requestFramePermissions": []
+}
